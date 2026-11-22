@@ -1,11 +1,11 @@
 {
-  "build": "13165946",
+  "build": "13220821",
   "language": "spanish",
-  "generated_at": "2026-11-22T06:20:23",
+  "generated_at": "2026-11-22T10:19:26",
   "inputs": {
     "base_en.ini": {
       "sha256": "99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea",
-      "path": "/home/runner/work/lazy-citizen-enhancements/lazy-citizen-enhancements/enhancements/base_en.ini"
+      "path": "D:\\starcitizen\\projects\\lce\\lazy-citizen-enhancements\\enhancements\\base_en.ini"
     },
     "base.ini": {
       "url": "https://raw.githubusercontent.com/Thord82/Star_citizen_ES/main/global.ini",
@@ -31,7 +31,7 @@
       "sha256": "12c0778115f481494b58ce1e5246876118ae708ae0905e4d9b1747d16c643082"
     },
     "mission_rewards_enhancements.ini": {
-      "sha256": "770183cd0eb9d565e057d03597ede1c07a53aef757cce25db8d5789a253e35f2"
+      "sha256": "16a9f6b1aa65cae5eae5deafb09323722c5f4490cba4da6c94ccce86f159de3e"
     },
     "journal_enhancements.ini": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -40,7 +40,7 @@
       "sha256": "0d215c18f09c1e9f6a87e50c547a7aea73891287ce33685c055e41385eced88a"
     },
     "global.ini": {
-      "sha256": "a686cd8434979d7986da226b32e85573b9cb34b58c8e5b7d2efb2f17b8174993"
+      "sha256": "43018f97a2b4899830cf9390ea8a3f9172294ce1f868381566154aaa4e1371c4"
     }
   }
 }

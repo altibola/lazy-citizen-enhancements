@@ -1,11 +1,11 @@
 {
-  "build": "13165946",
+  "build": "13220821",
   "language": "portuguese_br",
-  "generated_at": "2026-11-22T06:20:21",
+  "generated_at": "2026-11-22T10:19:03",
   "inputs": {
     "base_en.ini": {
       "sha256": "99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea",
-      "path": "/home/runner/work/lazy-citizen-enhancements/lazy-citizen-enhancements/enhancements/base_en.ini"
+      "path": "D:\\starcitizen\\projects\\lce\\lazy-citizen-enhancements\\enhancements\\base_en.ini"
     },
     "base.ini": {
       "url": "https://raw.githubusercontent.com/danielgmota/StarCitizen-Localization/develop/data/Localization/portuguese_(brazil)/global.ini",
@@ -19,19 +19,19 @@
   },
   "outputs": {
     "ships_desc_enhancements.ini": {
-      "sha256": "a1afaf9c2c045365a2d463d984a671dbb1050036300f5cef05aba15c9fedc7c6"
+      "sha256": "0fb6c471e6fcac95b99f986e1db8cab2537d4b800b25ef8f8991547a541b099e"
     },
     "components_desc_enhancements.ini": {
       "sha256": "091bbe858d545c2949e23f8b6e9458135cad2bcade43cf47058a78bed7733ccf"
     },
     "ship_weapons_desc_enhancements.ini": {
-      "sha256": "115a9e8122306f3e9da03df4b3c7cc08e2b06995a7913cabb16110ff7d30db34"
+      "sha256": "0d39239c59ccd10b6d493ba442c9f56504d0515c8dc3105d0f57250011f6be59"
     },
     "fps_weapons_desc_enhancements.ini": {
-      "sha256": "9547880896df54401602bd3f12d37cc5d60293d170fbf5e3e5cb63564cfe2bb6"
+      "sha256": "eed2870847dff81f46ffc2e9fec52f9a845b35c9eb0db02b46420eeef1468cd9"
     },
     "mission_rewards_enhancements.ini": {
-      "sha256": "07efde15ecb984cd1fadc1176f3dace8a709b2436cfd3f318ce6c6dce1ec1866"
+      "sha256": "8837e2c522f5d9bdc10942ebfef4baa538765acece07f5ce473b368b64ba5508"
     },
     "journal_enhancements.ini": {
       "sha256": "5715bd1b3e1571ef107bcf20ba875f3768f6368614458141452a3861546883fe"
@@ -40,7 +40,7 @@
       "sha256": "5c52a0c097315f4f681e42f8c136746fec579b8899058e476ede986a02f511c0"
     },
     "global.ini": {
-      "sha256": "f7242b8eb7985493c1f0222c77416ecf38159e42c2fdaac9a74f401ea5f2ae5e"
+      "sha256": "e642ae57deefbac9392e3e81f13b9b65dcfb2ef61e65d8a9301078f470738234"
     }
   }
 }

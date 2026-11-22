@@ -1,11 +1,11 @@
 {
-  "build": "13165946",
+  "build": "13220821",
   "language": "english",
-  "generated_at": "2026-11-22T06:20:18",
+  "generated_at": "2026-11-22T10:18:27",
   "inputs": {
     "base_en.ini": {
       "sha256": "99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea",
-      "path": "/home/runner/work/lazy-citizen-enhancements/lazy-citizen-enhancements/enhancements/base_en.ini"
+      "path": "D:\\starcitizen\\projects\\lce\\lazy-citizen-enhancements\\enhancements\\base_en.ini"
     },
     "base.ini": {
       "origin": "game",
@@ -27,7 +27,7 @@
       "sha256": "f7947ab8e12b024d0e020734b1a8ec4f6ae6094be62abe93b983e7f96fb5deb1"
     },
     "mission_rewards_enhancements.ini": {
-      "sha256": "a0830517fe2f44aaedc39540fc1fc58bc2e11bafe0bc05d0f10aa7857149fa56"
+      "sha256": "156995095819721ea509355a2f9140a5c1d35a6d70499397ce138e625cc114d9"
     },
     "journal_enhancements.ini": {
       "sha256": "41262f6a11d8dbad26c886bac676f5669bf3cd5d8e3496e8c3148a0a372820ec"
@@ -36,7 +36,7 @@
       "sha256": "d44552e2139e72f29ac16ab0e5e0df725e6091119cbae58419518a26fa197896"
     },
     "global.ini": {
-      "sha256": "e65b638d8d0d1d7830b962ea754df70edca8a3f3bedda5eebf25d365e156cb42"
+      "sha256": "9d87a517910977643727a1629dcc07cd040e6ebe07af4d652810d3e16110084f"
     }
   }
 }

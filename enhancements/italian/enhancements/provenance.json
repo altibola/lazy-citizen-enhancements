@@ -1,11 +1,11 @@
 {
-  "build": "13165946",
+  "build": "13220821",
   "language": "italian",
-  "generated_at": "2026-11-22T06:20:20",
+  "generated_at": "2026-11-22T10:18:49",
   "inputs": {
     "base_en.ini": {
       "sha256": "99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea",
-      "path": "/home/runner/work/lazy-citizen-enhancements/lazy-citizen-enhancements/enhancements/base_en.ini"
+      "path": "D:\\starcitizen\\projects\\lce\\lazy-citizen-enhancements\\enhancements\\base_en.ini"
     },
     "base.ini": {
       "url": "https://raw.githubusercontent.com/Dymerz/StarCitizen-Localization/main/data/Localization/italian_(italy)/global.ini",
@@ -31,7 +31,7 @@
       "sha256": "5d285cc2d89dac88c65918ce97dc6874fad787da25f6e10b71259b93bef5481f"
     },
     "mission_rewards_enhancements.ini": {
-      "sha256": "a0dd7326c212835cc52f151092f7b8556155e074df0a51731a53d1184569cbdc"
+      "sha256": "34e084d2c819f72a260b2be49492d1cbc489dfc303e27928322ae15d101dac17"
     },
     "journal_enhancements.ini": {
       "sha256": "044f175d27117ca1a1df13dcbd05f6e2fd75ab50538c7eb4da48d5a3bf5436ef"
@@ -40,7 +40,7 @@
       "sha256": "b7cb390ccec6d9d135a7c60006e3e093c41d3bd822fb0a17a959f729facf9042"
     },
     "global.ini": {
-      "sha256": "9f75ae0f27a428c9284934aba564353423dd78c80261b1c530e58a061e427b28"
+      "sha256": "5f7e528fa8d38465797165cfb68f70a86c7583c521e53500513d1ddf8de82dfb"
     }
   }
 }

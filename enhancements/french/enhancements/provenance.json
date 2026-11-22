@@ -1,11 +1,11 @@
 {
-  "build": "13165946",
+  "build": "13220821",
   "language": "french",
-  "generated_at": "2026-11-22T06:20:19",
+  "generated_at": "2026-11-22T10:18:38",
   "inputs": {
     "base_en.ini": {
       "sha256": "99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea",
-      "path": "/home/runner/work/lazy-citizen-enhancements/lazy-citizen-enhancements/enhancements/base_en.ini"
+      "path": "D:\\starcitizen\\projects\\lce\\lazy-citizen-enhancements\\enhancements\\base_en.ini"
     },
     "base.ini": {
       "url": "https://raw.githubusercontent.com/Dymerz/StarCitizen-Localization/main/data/Localization/french_(france)/global.ini",
@@ -19,19 +19,19 @@
   },
   "outputs": {
     "ships_desc_enhancements.ini": {
-      "sha256": "4484c7c4eced0c89a7f1056a379b1d6c9c7a105743d0a0abf4f50eb95aa66d8b"
+      "sha256": "3241d0ecfa58e02a29c8b6500c453090f6a6bfbcca3bec0f0c2005509631a636"
     },
     "components_desc_enhancements.ini": {
-      "sha256": "12d980ff26f56ee84551dddf099f9088c4a44d5ae4128cbd7d3bf563e7fdb69f"
+      "sha256": "6a1ece1c490e35bb627a76f6df44684156242d607bd4682225d587736fd50b7d"
     },
     "ship_weapons_desc_enhancements.ini": {
-      "sha256": "6b420a00e5d937ef4cbca8982c449037a75168d718f2510447f0eca4724d3b93"
+      "sha256": "52799db643929cb72d07cb7ffb8795f494a6736c72c329d86d2c53d71bb5ff99"
     },
     "fps_weapons_desc_enhancements.ini": {
-      "sha256": "840eb1fc0a4a9f93ce83f9da1f7525240cecf9c3fb72eeeabd672a92482d60d1"
+      "sha256": "6b7f4a097c0a2972304f3ba8c40d84cf96bad66638467f3dbd0c3b4bfe1f0eee"
     },
     "mission_rewards_enhancements.ini": {
-      "sha256": "49133e899828be71b7ad6ec77ddc09b4f05ed40f1f613bfe46a9e8b9f24837e5"
+      "sha256": "53afefa0f80b4f28c2e2cf8e86383dfd186f72b421903a28ba19560fafe7d239"
     },
     "journal_enhancements.ini": {
       "sha256": "4aa41d57e3aaec6cba1f2343c1aed25c029a69b55083c735a1465d282d0e4966"
@@ -40,7 +40,7 @@
       "sha256": "98de7fd69308ad8ddf012441c99aed1cb703640d788cf44f8cb3ed6c812186de"
     },
     "global.ini": {
-      "sha256": "4bde03b71c83a877cecaf12dc6af8edcde3071e1f93e3d23790581b9f116b148"
+      "sha256": "f9d3600e9fa68b61c87e12a3d12928f426c935b17574f1f5093cf68c15caddd2"
     }
   }
 }

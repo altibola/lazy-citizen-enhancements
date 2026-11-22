@@ -6,8 +6,8 @@
 
 | Field | Value |
 |---|---|
-| Public Version | `4.10.3-live-13165946` |
-| Build (P4CL) | `13165946` |
+| Public Version | `4.10.3-live-13220821` |
+| Build (P4CL) | `13220821` |
 | Environment | `LIVE` |
 | `base_en.ini` sha256 | `99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea` |
 
@@ -30,91 +30,91 @@ What was passed to the generator/merger and what it produced.
 
 ### english
 
-- Generated at: `2026-11-22T06:20:18` (build `13165946`)
+- Generated at: `2026-11-22T10:18:27` (build `13220821`)
 - Input `base_en.ini` (game build): sha256 `99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea`
 - Input `base.ini`: the game's own English base (no community translation) — sha256 `99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea`
 - Outputs (8 files):
   - `components_desc_enhancements.ini` — sha256 `5973937ab669ab84a2cbb2d94fbf26b8f4f6e8e2fefacce5fc435c795ef9b052`
   - `fps_weapons_desc_enhancements.ini` — sha256 `f7947ab8e12b024d0e020734b1a8ec4f6ae6094be62abe93b983e7f96fb5deb1`
-  - `global.ini` — sha256 `e65b638d8d0d1d7830b962ea754df70edca8a3f3bedda5eebf25d365e156cb42`
+  - `global.ini` — sha256 `9d87a517910977643727a1629dcc07cd040e6ebe07af4d652810d3e16110084f`
   - `journal_enhancements.ini` — sha256 `41262f6a11d8dbad26c886bac676f5669bf3cd5d8e3496e8c3148a0a372820ec`
   - `missile_enhancements.ini` — sha256 `d44552e2139e72f29ac16ab0e5e0df725e6091119cbae58419518a26fa197896`
-  - `mission_rewards_enhancements.ini` — sha256 `a0830517fe2f44aaedc39540fc1fc58bc2e11bafe0bc05d0f10aa7857149fa56`
+  - `mission_rewards_enhancements.ini` — sha256 `156995095819721ea509355a2f9140a5c1d35a6d70499397ce138e625cc114d9`
   - `ship_weapons_desc_enhancements.ini` — sha256 `2b78390fa1c8b3be460ea08282ca84528379dbeda9efcece986f4b57891ef1d5`
   - `ships_desc_enhancements.ini` — sha256 `71705d44e0d39ecbd0707482118afd80d75985aadb6d73c7b25dca87c854e166`
 
 ### french
 
-- Generated at: `2026-11-22T06:20:19` (build `13165946`)
+- Generated at: `2026-11-22T10:18:38` (build `13220821`)
 - Input `base_en.ini` (game build): sha256 `99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea`
 - Input `base.ini` (original translation): `Dymerz/StarCitizen-Localization@e497c66` — sha256 `60205e545d2c3883c30ccbc5a2182ca00272a5df91c1f0c67bb5fa8b2555a40f`
 - Outputs (8 files):
-  - `components_desc_enhancements.ini` — sha256 `12d980ff26f56ee84551dddf099f9088c4a44d5ae4128cbd7d3bf563e7fdb69f`
-  - `fps_weapons_desc_enhancements.ini` — sha256 `840eb1fc0a4a9f93ce83f9da1f7525240cecf9c3fb72eeeabd672a92482d60d1`
-  - `global.ini` — sha256 `4bde03b71c83a877cecaf12dc6af8edcde3071e1f93e3d23790581b9f116b148`
+  - `components_desc_enhancements.ini` — sha256 `6a1ece1c490e35bb627a76f6df44684156242d607bd4682225d587736fd50b7d`
+  - `fps_weapons_desc_enhancements.ini` — sha256 `6b7f4a097c0a2972304f3ba8c40d84cf96bad66638467f3dbd0c3b4bfe1f0eee`
+  - `global.ini` — sha256 `f9d3600e9fa68b61c87e12a3d12928f426c935b17574f1f5093cf68c15caddd2`
   - `journal_enhancements.ini` — sha256 `4aa41d57e3aaec6cba1f2343c1aed25c029a69b55083c735a1465d282d0e4966`
   - `missile_enhancements.ini` — sha256 `98de7fd69308ad8ddf012441c99aed1cb703640d788cf44f8cb3ed6c812186de`
-  - `mission_rewards_enhancements.ini` — sha256 `49133e899828be71b7ad6ec77ddc09b4f05ed40f1f613bfe46a9e8b9f24837e5`
-  - `ship_weapons_desc_enhancements.ini` — sha256 `6b420a00e5d937ef4cbca8982c449037a75168d718f2510447f0eca4724d3b93`
-  - `ships_desc_enhancements.ini` — sha256 `4484c7c4eced0c89a7f1056a379b1d6c9c7a105743d0a0abf4f50eb95aa66d8b`
+  - `mission_rewards_enhancements.ini` — sha256 `53afefa0f80b4f28c2e2cf8e86383dfd186f72b421903a28ba19560fafe7d239`
+  - `ship_weapons_desc_enhancements.ini` — sha256 `52799db643929cb72d07cb7ffb8795f494a6736c72c329d86d2c53d71bb5ff99`
+  - `ships_desc_enhancements.ini` — sha256 `3241d0ecfa58e02a29c8b6500c453090f6a6bfbcca3bec0f0c2005509631a636`
 
 ### italian
 
-- Generated at: `2026-11-22T06:20:20` (build `13165946`)
+- Generated at: `2026-11-22T10:18:49` (build `13220821`)
 - Input `base_en.ini` (game build): sha256 `99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea`
 - Input `base.ini` (original translation): `Dymerz/StarCitizen-Localization@e497c66` — sha256 `fb5ef74c6a4aa77bf79b133f0a04f3f70b4b82a3241cb3f6bec36f3eaa3de765`
 - Outputs (8 files):
   - `components_desc_enhancements.ini` — sha256 `8dbaa8d4a341608d64e2bbb5032a35754334647a6111b8fec19fd0b51b8a4b82`
   - `fps_weapons_desc_enhancements.ini` — sha256 `5d285cc2d89dac88c65918ce97dc6874fad787da25f6e10b71259b93bef5481f`
-  - `global.ini` — sha256 `9f75ae0f27a428c9284934aba564353423dd78c80261b1c530e58a061e427b28`
+  - `global.ini` — sha256 `5f7e528fa8d38465797165cfb68f70a86c7583c521e53500513d1ddf8de82dfb`
   - `journal_enhancements.ini` — sha256 `044f175d27117ca1a1df13dcbd05f6e2fd75ab50538c7eb4da48d5a3bf5436ef`
   - `missile_enhancements.ini` — sha256 `b7cb390ccec6d9d135a7c60006e3e093c41d3bd822fb0a17a959f729facf9042`
-  - `mission_rewards_enhancements.ini` — sha256 `a0dd7326c212835cc52f151092f7b8556155e074df0a51731a53d1184569cbdc`
+  - `mission_rewards_enhancements.ini` — sha256 `34e084d2c819f72a260b2be49492d1cbc489dfc303e27928322ae15d101dac17`
   - `ship_weapons_desc_enhancements.ini` — sha256 `406fc908168427da55ca2c0166477aad0cea92005ecd7863d50ff37d196c7f07`
   - `ships_desc_enhancements.ini` — sha256 `f05d7ef7c29ac714e53d7dd9d147a22d7be87a07a83ae74da1bc155661c33014`
 
 ### portuguese_br
 
-- Generated at: `2026-11-22T06:20:21` (build `13165946`)
+- Generated at: `2026-11-22T10:19:03` (build `13220821`)
 - Input `base_en.ini` (game build): sha256 `99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea`
 - Input `base.ini` (original translation): `danielgmota/StarCitizen-Localization@5f8960a` — sha256 `6d52d5700c17f886f88e3e61edd2125de6f5e7727b118dc9c2079233c9d3bae1`
 - Outputs (8 files):
   - `components_desc_enhancements.ini` — sha256 `091bbe858d545c2949e23f8b6e9458135cad2bcade43cf47058a78bed7733ccf`
-  - `fps_weapons_desc_enhancements.ini` — sha256 `9547880896df54401602bd3f12d37cc5d60293d170fbf5e3e5cb63564cfe2bb6`
-  - `global.ini` — sha256 `f7242b8eb7985493c1f0222c77416ecf38159e42c2fdaac9a74f401ea5f2ae5e`
+  - `fps_weapons_desc_enhancements.ini` — sha256 `eed2870847dff81f46ffc2e9fec52f9a845b35c9eb0db02b46420eeef1468cd9`
+  - `global.ini` — sha256 `e642ae57deefbac9392e3e81f13b9b65dcfb2ef61e65d8a9301078f470738234`
   - `journal_enhancements.ini` — sha256 `5715bd1b3e1571ef107bcf20ba875f3768f6368614458141452a3861546883fe`
   - `missile_enhancements.ini` — sha256 `5c52a0c097315f4f681e42f8c136746fec579b8899058e476ede986a02f511c0`
-  - `mission_rewards_enhancements.ini` — sha256 `07efde15ecb984cd1fadc1176f3dace8a709b2436cfd3f318ce6c6dce1ec1866`
-  - `ship_weapons_desc_enhancements.ini` — sha256 `115a9e8122306f3e9da03df4b3c7cc08e2b06995a7913cabb16110ff7d30db34`
-  - `ships_desc_enhancements.ini` — sha256 `a1afaf9c2c045365a2d463d984a671dbb1050036300f5cef05aba15c9fedc7c6`
+  - `mission_rewards_enhancements.ini` — sha256 `8837e2c522f5d9bdc10942ebfef4baa538765acece07f5ce473b368b64ba5508`
+  - `ship_weapons_desc_enhancements.ini` — sha256 `0d39239c59ccd10b6d493ba442c9f56504d0515c8dc3105d0f57250011f6be59`
+  - `ships_desc_enhancements.ini` — sha256 `0fb6c471e6fcac95b99f986e1db8cab2537d4b800b25ef8f8991547a541b099e`
 
 ### portuguese_br_dymerz
 
-- Generated at: `2026-11-22T06:20:22` (build `13165946`)
+- Generated at: `2026-11-22T10:19:15` (build `13220821`)
 - Input `base_en.ini` (game build): sha256 `99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea`
 - Input `base.ini` (original translation): `Dymerz/StarCitizen-Localization@e497c66` — sha256 `ba7695603ce3a1c5056d2129d82ebbaca6f9a037aa045ef0ee22f43d5e44f334`
 - Outputs (8 files):
   - `components_desc_enhancements.ini` — sha256 `1cd19e3e76f6a2873f603ee51beaeeb7e4195c27ab5fef2a2381046f0a3efe9e`
   - `fps_weapons_desc_enhancements.ini` — sha256 `4af90347e00437ed59bdd6421e41b9ca04337d935948cd43e2e60b9c080621c7`
-  - `global.ini` — sha256 `30865b241240a652ceb5e014291e8357996bbe7d40db95d174c37f28b3573c29`
+  - `global.ini` — sha256 `fb6faee671f6307e173c45fc6073d67c2d8663dbf7708fa51607e08b2fb54a01`
   - `journal_enhancements.ini` — sha256 `22a5e20608d3066e664d832e2b81134e68dfa64341eefd463399400d8670216e`
   - `missile_enhancements.ini` — sha256 `5db3f98f0bb834f2a7acdf336db26c98b5d415a92a7da0ebcd5f8676cef5ef34`
-  - `mission_rewards_enhancements.ini` — sha256 `a6442674722b9dd0b78faf94ab67305a6a2bcfe5413c76994998c470ad3b57ef`
+  - `mission_rewards_enhancements.ini` — sha256 `ff33439d90de39303e65f5012f0e9e2650fc148dd31a8fc11fd68cd070b113b6`
   - `ship_weapons_desc_enhancements.ini` — sha256 `615538fb54d377aa623d5a277044398d73d6d85a89f1dd269bacd5dacf4d422c`
   - `ships_desc_enhancements.ini` — sha256 `829c0d9a405ced1195a8e5e234a13540e8cd41bb2b0854a38366245295e13217`
 
 ### spanish
 
-- Generated at: `2026-11-22T06:20:23` (build `13165946`)
+- Generated at: `2026-11-22T10:19:26` (build `13220821`)
 - Input `base_en.ini` (game build): sha256 `99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea`
 - Input `base.ini` (original translation): `Thord82/Star_citizen_ES@56e6215` — sha256 `5181b3b49ab5df1d0de35ba6e1960a11b4fe278bc76e91c088dc7b2b9f64a70b`
 - Outputs (8 files):
   - `components_desc_enhancements.ini` — sha256 `dbb5e01f566169374bcd96e108d029b0f1bcfdee98b514f0240347ed84a3c433`
   - `fps_weapons_desc_enhancements.ini` — sha256 `12c0778115f481494b58ce1e5246876118ae708ae0905e4d9b1747d16c643082`
-  - `global.ini` — sha256 `a686cd8434979d7986da226b32e85573b9cb34b58c8e5b7d2efb2f17b8174993`
+  - `global.ini` — sha256 `43018f97a2b4899830cf9390ea8a3f9172294ce1f868381566154aaa4e1371c4`
   - `journal_enhancements.ini` — sha256 `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
   - `missile_enhancements.ini` — sha256 `0d215c18f09c1e9f6a87e50c547a7aea73891287ce33685c055e41385eced88a`
-  - `mission_rewards_enhancements.ini` — sha256 `770183cd0eb9d565e057d03597ede1c07a53aef757cce25db8d5789a253e35f2`
+  - `mission_rewards_enhancements.ini` — sha256 `16a9f6b1aa65cae5eae5deafb09323722c5f4490cba4da6c94ccce86f159de3e`
   - `ship_weapons_desc_enhancements.ini` — sha256 `98e7300caf566402d3409798b6f520bdd5de33ab6ecc670a90287cc95071e2c3`
   - `ships_desc_enhancements.ini` — sha256 `0b2ac095ae1738d1d6c0e26316ad49e549402a9ffa10ffe6c6843f626219a833`
 
