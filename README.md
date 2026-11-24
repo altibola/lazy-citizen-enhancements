@@ -29,14 +29,14 @@ irm "https://raw.githubusercontent.com/altibola/lazy-citizen-enhancements/LIVE/i
 
 <!-- VERSION-STATUS:START -->
 
-_Last updated: **2026-11-22 13:19 UTC** — refreshed automatically every 15 minutes by the **Update community translations** workflow._
+_Last updated: **2026-11-24 05:50 UTC** — refreshed automatically every 15 minutes by the **Update community translations** workflow._
 
 | Source | Pinned (this repo) | Upstream HEAD | Status |
 |---|---|---|---|
 | Game build (P4CL) | `4.10.3-live-13220821` <br/> `(P4CL: 13220821)` | — | — |
 | french — [`Dymerz/StarCitizen-Localization@main`](https://github.com/Dymerz/StarCitizen-Localization/tree/main) | [`e497c66`](https://github.com/Dymerz/StarCitizen-Localization/commit/e497c66dbcdcb15d187c1477e1f3126a95b22100) | `e497c66` | ✅ up to date (pinned at build) |
 | italian — [`Dymerz/StarCitizen-Localization@main`](https://github.com/Dymerz/StarCitizen-Localization/tree/main) | [`e497c66`](https://github.com/Dymerz/StarCitizen-Localization/commit/e497c66dbcdcb15d187c1477e1f3126a95b22100) | `e497c66` | ✅ up to date (pinned at build) |
-| portuguese_br — [`danielgmota/StarCitizen-Localization@develop`](https://github.com/danielgmota/StarCitizen-Localization/tree/develop) | [`5f8960a`](https://github.com/danielgmota/StarCitizen-Localization/commit/5f8960a7b271573b02f2479c83f52df1a98eaa56) | `5f8960a` | ✅ up to date (pinned at build) |
+| portuguese_br — [`danielgmota/StarCitizen-Localization@develop`](https://github.com/danielgmota/StarCitizen-Localization/tree/develop) | [`2b71c18`](https://github.com/danielgmota/StarCitizen-Localization/commit/2b71c189addd423eb21f5b017e43e41c173a855f) | `2b71c18` | ✅ up to date (pinned at build) |
 | portuguese_br_dymerz — [`Dymerz/StarCitizen-Localization@main`](https://github.com/Dymerz/StarCitizen-Localization/tree/main) | [`e497c66`](https://github.com/Dymerz/StarCitizen-Localization/commit/e497c66dbcdcb15d187c1477e1f3126a95b22100) | `e497c66` | ✅ up to date (pinned at build) |
 | spanish — [`Thord82/Star_citizen_ES@main`](https://github.com/Thord82/Star_citizen_ES/tree/main) | [`56e6215`](https://github.com/Thord82/Star_citizen_ES/commit/56e6215558b6e3f49851597289761154fa516781) | `56e6215` | ✅ up to date (pinned at build) |
 
