@@ -1,7 +1,7 @@
 {
   "build": "13220821",
   "language": "portuguese_br",
-  "generated_at": "2026-11-27T22:21:25",
+  "generated_at": "2026-11-28T13:01:38",
   "inputs": {
     "base_en.ini": {
       "sha256": "99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea",
@@ -9,12 +9,12 @@
     },
     "base.ini": {
       "url": "https://raw.githubusercontent.com/danielgmota/StarCitizen-Localization/develop/data/Localization/portuguese_(brazil)/global.ini",
-      "sha256": "6b83c39619831f4f7c0ca34f978eaab8ff3763df5416fc932296e28597f137e2",
+      "sha256": "f9523d76f3eda7c3e9daeaddfd9f0e3d237bc7b9144b45d066e74a2990346c66",
       "owner": "danielgmota",
       "repo": "StarCitizen-Localization",
       "branch": "develop",
-      "commit": "d8e1f697c93a98e95be4ba342daf7c1e9d83802e",
-      "permalink": "https://github.com/danielgmota/StarCitizen-Localization/blob/d8e1f697c93a98e95be4ba342daf7c1e9d83802e/data/Localization/portuguese_(brazil)/global.ini"
+      "commit": "c09087eb95fa1a4b210ff6808725b083723ab144",
+      "permalink": "https://github.com/danielgmota/StarCitizen-Localization/blob/c09087eb95fa1a4b210ff6808725b083723ab144/data/Localization/portuguese_(brazil)/global.ini"
     }
   },
   "outputs": {
@@ -40,7 +40,7 @@
       "sha256": "5c52a0c097315f4f681e42f8c136746fec579b8899058e476ede986a02f511c0"
     },
     "global.ini": {
-      "sha256": "82f2122b39a005a7fd084750616f535b7b75ad6d01416dfbe6057c074d610a1c"
+      "sha256": "597726f459fc799da4b67c1595fd7b3c7d35a6f44f20c9bae833529c4d3755bc"
     }
   }
 }
