@@ -1,9 +1,9 @@
 {
   "url": "https://raw.githubusercontent.com/danielgmota/StarCitizen-Localization/develop/data/Localization/portuguese_(brazil)/global.ini",
-  "sha256": "f9523d76f3eda7c3e9daeaddfd9f0e3d237bc7b9144b45d066e74a2990346c66",
+  "sha256": "650a86f776f2711d1973c6bbd8391cc5a3964277c62933ddba2091de1d8cf91b",
   "owner": "danielgmota",
   "repo": "StarCitizen-Localization",
   "branch": "develop",
-  "commit": "c09087eb95fa1a4b210ff6808725b083723ab144",
-  "permalink": "https://github.com/danielgmota/StarCitizen-Localization/blob/c09087eb95fa1a4b210ff6808725b083723ab144/data/Localization/portuguese_(brazil)/global.ini"
+  "commit": "2f79bd721a19b526206d573be27f08d15968687c",
+  "permalink": "https://github.com/danielgmota/StarCitizen-Localization/blob/2f79bd721a19b526206d573be27f08d15968687c/data/Localization/portuguese_(brazil)/global.ini"
 }
