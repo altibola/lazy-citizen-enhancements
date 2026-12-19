@@ -1,11 +1,11 @@
 {
-  "build": "13220821",
+  "build": "13468618",
   "language": "spanish",
-  "generated_at": "2026-12-17T14:39:22",
+  "generated_at": "2026-12-18T23:26:54",
   "inputs": {
     "base_en.ini": {
-      "sha256": "99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea",
-      "path": "/home/runner/work/lazy-citizen-enhancements/lazy-citizen-enhancements/enhancements/base_en.ini"
+      "sha256": "2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424",
+      "path": "D:\\starcitizen\\projects\\lce\\lazy-citizen-enhancements\\enhancements\\base_en.ini"
     },
     "base.ini": {
       "url": "https://raw.githubusercontent.com/Thord82/Star_citizen_ES/main/global.ini",
@@ -19,28 +19,28 @@
   },
   "outputs": {
     "ships_desc_enhancements.ini": {
-      "sha256": "0b2ac095ae1738d1d6c0e26316ad49e549402a9ffa10ffe6c6843f626219a833"
+      "sha256": "01f530d9540216085669551a0fe74f02d0c1f7ab17dbb691075eee48810d50a8"
     },
     "components_desc_enhancements.ini": {
-      "sha256": "dbb5e01f566169374bcd96e108d029b0f1bcfdee98b514f0240347ed84a3c433"
+      "sha256": "4eb89cd46f7e4394cd6ef7baa38bc0d4abbd7a7e67b09a1f785c76db8a58b3ad"
     },
     "ship_weapons_desc_enhancements.ini": {
-      "sha256": "98e7300caf566402d3409798b6f520bdd5de33ab6ecc670a90287cc95071e2c3"
+      "sha256": "e388f56d42cc068a81e63f443c931a60d83ef160b463087b0e2e0d8c7d829a6e"
     },
     "fps_weapons_desc_enhancements.ini": {
-      "sha256": "12c0778115f481494b58ce1e5246876118ae708ae0905e4d9b1747d16c643082"
+      "sha256": "5bd0e1e7e02c444f50ae224c527f95f15f62367baed7529cfb6eaf138ade503f"
     },
     "mission_rewards_enhancements.ini": {
-      "sha256": "16a9f6b1aa65cae5eae5deafb09323722c5f4490cba4da6c94ccce86f159de3e"
+      "sha256": "b2f08b3fce36d4f2642c651f6d4e99171f6705d47594ed2b5adec08782b483cf"
     },
     "journal_enhancements.ini": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "missile_enhancements.ini": {
-      "sha256": "0d215c18f09c1e9f6a87e50c547a7aea73891287ce33685c055e41385eced88a"
+      "sha256": "a395fed827ab3d8fd84a3400a02f5cc932bbbfdbc62c493f9f654c6ba9560643"
     },
     "global.ini": {
-      "sha256": "43018f97a2b4899830cf9390ea8a3f9172294ce1f868381566154aaa4e1371c4"
+      "sha256": "320e3c362f34aa524f0a4ad4ea06da45816b169da9a0f9c68952573eb32d5b5a"
     }
   }
 }

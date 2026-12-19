@@ -1,46 +1,46 @@
 {
-  "build": "13220821",
+  "build": "13468618",
   "language": "portuguese_br_dymerz",
-  "generated_at": "2026-12-17T14:39:20",
+  "generated_at": "2026-12-18T23:24:37",
   "inputs": {
     "base_en.ini": {
-      "sha256": "99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea",
-      "path": "/home/runner/work/lazy-citizen-enhancements/lazy-citizen-enhancements/enhancements/base_en.ini"
+      "sha256": "2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424",
+      "path": "D:\\starcitizen\\projects\\lce\\lazy-citizen-enhancements\\enhancements\\base_en.ini"
     },
     "base.ini": {
       "url": "https://raw.githubusercontent.com/Dymerz/StarCitizen-Localization/main/data/Localization/portuguese_(brazil)/global.ini",
-      "sha256": "ba7695603ce3a1c5056d2129d82ebbaca6f9a037aa045ef0ee22f43d5e44f334",
+      "sha256": "ae5088bf05e0196cc1d3203a214cdc1c0203d8d70a43083bf3fe754f065693b1",
       "owner": "Dymerz",
       "repo": "StarCitizen-Localization",
       "branch": "main",
-      "commit": "e497c66dbcdcb15d187c1477e1f3126a95b22100",
-      "permalink": "https://github.com/Dymerz/StarCitizen-Localization/blob/e497c66dbcdcb15d187c1477e1f3126a95b22100/data/Localization/portuguese_(brazil)/global.ini"
+      "commit": "76dee205b83b4f6ba520f7e5b9677044d06ef09c",
+      "permalink": "https://github.com/Dymerz/StarCitizen-Localization/blob/76dee205b83b4f6ba520f7e5b9677044d06ef09c/data/Localization/portuguese_(brazil)/global.ini"
     }
   },
   "outputs": {
     "ships_desc_enhancements.ini": {
-      "sha256": "829c0d9a405ced1195a8e5e234a13540e8cd41bb2b0854a38366245295e13217"
+      "sha256": "11bd52a391a926bd0f665ec25c0299ebbdbf772f48d24391e832ddaead5f26ef"
     },
     "components_desc_enhancements.ini": {
-      "sha256": "1cd19e3e76f6a2873f603ee51beaeeb7e4195c27ab5fef2a2381046f0a3efe9e"
+      "sha256": "7215c1bf5330c0d81a720f568fca245ed5c7270c2d7658446f28ad729246b7ab"
     },
     "ship_weapons_desc_enhancements.ini": {
-      "sha256": "615538fb54d377aa623d5a277044398d73d6d85a89f1dd269bacd5dacf4d422c"
+      "sha256": "99b0006243dd714bbd16477d1ca7859a8d0752b0250c794d9644b59b7f5f5720"
     },
     "fps_weapons_desc_enhancements.ini": {
-      "sha256": "4af90347e00437ed59bdd6421e41b9ca04337d935948cd43e2e60b9c080621c7"
+      "sha256": "6c6b71a0e1147fbe0b10ebc2cda84b143bbce04b09e8ed80492e6771fe98fa13"
     },
     "mission_rewards_enhancements.ini": {
-      "sha256": "ff33439d90de39303e65f5012f0e9e2650fc148dd31a8fc11fd68cd070b113b6"
+      "sha256": "1defb1fd9215680de5f2d8f6937e641a3d58bc3cea831593db8e5c5d88415d76"
     },
     "journal_enhancements.ini": {
-      "sha256": "22a5e20608d3066e664d832e2b81134e68dfa64341eefd463399400d8670216e"
+      "sha256": "190eded551ef9a197144992a4dc80d7d483d4521bba7528e93d0276f94d27f53"
     },
     "missile_enhancements.ini": {
-      "sha256": "5db3f98f0bb834f2a7acdf336db26c98b5d415a92a7da0ebcd5f8676cef5ef34"
+      "sha256": "c43349dd6ddcd710f72c7ebd79d05dfaeac02fc8cd5e4a8af9b3937cff9b0fb2"
     },
     "global.ini": {
-      "sha256": "fb6faee671f6307e173c45fc6073d67c2d8663dbf7708fa51607e08b2fb54a01"
+      "sha256": "b74f9c86be4e687a3f07d0c29121c6e2b0e63b7defc2ee1a3fd312769521dfdb"
     }
   }
 }

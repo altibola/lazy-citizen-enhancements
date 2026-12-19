@@ -1,42 +1,42 @@
 {
-  "build": "13220821",
+  "build": "13468618",
   "language": "english",
-  "generated_at": "2026-12-17T14:39:16",
+  "generated_at": "2026-12-18T23:14:16",
   "inputs": {
     "base_en.ini": {
-      "sha256": "99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea",
-      "path": "/home/runner/work/lazy-citizen-enhancements/lazy-citizen-enhancements/enhancements/base_en.ini"
+      "sha256": "2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424",
+      "path": "D:\\starcitizen\\projects\\lce\\lazy-citizen-enhancements\\enhancements\\base_en.ini"
     },
     "base.ini": {
       "origin": "game",
       "description": "English global.ini extracted from the game build (base_en.ini)",
-      "sha256": "99113d762aaabeb1519458e6fdca7b45610bcce3c5e3adfb795c79a96fcb7cea"
+      "sha256": "2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424"
     }
   },
   "outputs": {
     "ships_desc_enhancements.ini": {
-      "sha256": "71705d44e0d39ecbd0707482118afd80d75985aadb6d73c7b25dca87c854e166"
+      "sha256": "028295d9f74f2b14310440d14be8ae0355d1c4031389803fbdd4fa1353115368"
     },
     "components_desc_enhancements.ini": {
-      "sha256": "5973937ab669ab84a2cbb2d94fbf26b8f4f6e8e2fefacce5fc435c795ef9b052"
+      "sha256": "afcd452192908f4945afa01a1f77b92f7b5284ec646edee7ec8c46bcd9cd8375"
     },
     "ship_weapons_desc_enhancements.ini": {
-      "sha256": "2b78390fa1c8b3be460ea08282ca84528379dbeda9efcece986f4b57891ef1d5"
+      "sha256": "503ec25c094a0753bf1b46e2f6d2531fea237ab3be4b4f0a6d67bc3aa988dbde"
     },
     "fps_weapons_desc_enhancements.ini": {
-      "sha256": "f7947ab8e12b024d0e020734b1a8ec4f6ae6094be62abe93b983e7f96fb5deb1"
+      "sha256": "7d0d9841348ecbac5e5da771e424d2f44a5f27a4e8446fddadaec30cd0832bba"
     },
     "mission_rewards_enhancements.ini": {
-      "sha256": "156995095819721ea509355a2f9140a5c1d35a6d70499397ce138e625cc114d9"
+      "sha256": "4dd03a4f7379578795df1b766847a036f6ca06a6fb860bd9f7abd8a14cdbbd92"
     },
     "journal_enhancements.ini": {
-      "sha256": "41262f6a11d8dbad26c886bac676f5669bf3cd5d8e3496e8c3148a0a372820ec"
+      "sha256": "7ec224a6986afcbe98d2f4c314bf5f3846db74bc69745c7ebd5c19774fa1893a"
     },
     "missile_enhancements.ini": {
-      "sha256": "d44552e2139e72f29ac16ab0e5e0df725e6091119cbae58419518a26fa197896"
+      "sha256": "c4c483918d4cb00cffd42bf72865d22e1b8f06f23434cc87f5b0d436a3acea07"
     },
     "global.ini": {
-      "sha256": "9d87a517910977643727a1629dcc07cd040e6ebe07af4d652810d3e16110084f"
+      "sha256": "fbcd35424b0b2286c20594910356bd7bf3172117f8f900eef5f4014ab97aef5b"
     }
   }
 }

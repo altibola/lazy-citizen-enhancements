@@ -2,6 +2,10 @@
   "_comment": "Terms found in generated enhancement texts that no glossary rule matched. To translate them, copy entries into translations/glossaries/it.json as [\"term\", \"translation\"] rules and re-run translate_enhancements.py.",
   "untranslated": [
     {
+      "term": "Energy:",
+      "occurrences": 72
+    },
+    {
       "term": "Ace Pilot:",
       "occurrences": 15
     },
@@ -27,6 +31,10 @@
     },
     {
       "term": "Prestige 2:",
+      "occurrences": 1
+    },
+    {
+      "term": "Max Portata di Aggancio:",
       "occurrences": 1
     }
   ]

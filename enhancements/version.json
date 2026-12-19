@@ -1,12 +1,12 @@
 {
-  "version": "13220821",
-  "display_version": "4.10.3-live-13220821",
+  "version": "13468618",
+  "display_version": "5.0.0-live-13468618",
   "environment": "LIVE",
   "translations": {
-    "french": "e497c66dbcdcb15d187c1477e1f3126a95b22100",
-    "italian": "e497c66dbcdcb15d187c1477e1f3126a95b22100",
-    "portuguese_br": "582c6477d42b66e62c879da91f2f07d7a07833eb",
-    "portuguese_br_dymerz": "e497c66dbcdcb15d187c1477e1f3126a95b22100",
+    "french": "76dee205b83b4f6ba520f7e5b9677044d06ef09c",
+    "italian": "76dee205b83b4f6ba520f7e5b9677044d06ef09c",
+    "portuguese_br": "4689ddf00fa88b8c70c719d9b29acfe0f59266eb",
+    "portuguese_br_dymerz": "76dee205b83b4f6ba520f7e5b9677044d06ef09c",
     "spanish": "56e6215558b6e3f49851597289761154fa516781"
   }
 }
