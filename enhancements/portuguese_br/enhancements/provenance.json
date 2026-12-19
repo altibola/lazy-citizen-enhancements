@@ -1,20 +1,20 @@
 {
   "build": "13468618",
   "language": "portuguese_br",
-  "generated_at": "2026-12-18T23:21:52",
+  "generated_at": "2026-12-19T14:42:45",
   "inputs": {
     "base_en.ini": {
       "sha256": "2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424",
-      "path": "D:\\starcitizen\\projects\\lce\\lazy-citizen-enhancements\\enhancements\\base_en.ini"
+      "path": "/home/runner/work/lazy-citizen-enhancements/lazy-citizen-enhancements/enhancements/base_en.ini"
     },
     "base.ini": {
       "url": "https://raw.githubusercontent.com/danielgmota/StarCitizen-Localization/develop/data/Localization/portuguese_(brazil)/global.ini",
-      "sha256": "53d75864604b168c12147a4fac6cc10e9bb699e1549d0518236d2e43ae1d2e66",
+      "sha256": "793d9214659b11b98d869ac49ecfa4921180425b199ea7c9a3867862cd2d9830",
       "owner": "danielgmota",
       "repo": "StarCitizen-Localization",
       "branch": "develop",
-      "commit": "4689ddf00fa88b8c70c719d9b29acfe0f59266eb",
-      "permalink": "https://github.com/danielgmota/StarCitizen-Localization/blob/4689ddf00fa88b8c70c719d9b29acfe0f59266eb/data/Localization/portuguese_(brazil)/global.ini"
+      "commit": "77e0705eb85140095e04d0a130bf96c3cb68d63b",
+      "permalink": "https://github.com/danielgmota/StarCitizen-Localization/blob/77e0705eb85140095e04d0a130bf96c3cb68d63b/data/Localization/portuguese_(brazil)/global.ini"
     }
   },
   "outputs": {
@@ -40,7 +40,7 @@
       "sha256": "3df357151d99cf4e5c9ef5efc44f57d4e392cdb370d75bf72c4b8d373f425703"
     },
     "global.ini": {
-      "sha256": "48df5c159665c318883930ced90307b177c133100b5f17fc4a394a43f8927a94"
+      "sha256": "4f4df31aeed9b49a3ec72b13afb15ebfe8562670b8ca8ed4624f65c9e1b8f687"
     }
   }
 }

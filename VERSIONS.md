@@ -20,7 +20,7 @@ The unmodified upstream files each language was built from.
 | english | _Star Citizen (game build — `base_en.ini`)_ | — | `2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424` |
 | french | `Dymerz/StarCitizen-Localization@main` | [`76dee20`](https://github.com/Dymerz/StarCitizen-Localization/blob/76dee205b83b4f6ba520f7e5b9677044d06ef09c/data/Localization/french_(france)/global.ini) | `60205e545d2c3883c30ccbc5a2182ca00272a5df91c1f0c67bb5fa8b2555a40f` |
 | italian | `Dymerz/StarCitizen-Localization@main` | [`76dee20`](https://github.com/Dymerz/StarCitizen-Localization/blob/76dee205b83b4f6ba520f7e5b9677044d06ef09c/data/Localization/italian_(italy)/global.ini) | `fb5ef74c6a4aa77bf79b133f0a04f3f70b4b82a3241cb3f6bec36f3eaa3de765` |
-| portuguese_br | `danielgmota/StarCitizen-Localization@develop` | [`4689ddf`](https://github.com/danielgmota/StarCitizen-Localization/blob/4689ddf00fa88b8c70c719d9b29acfe0f59266eb/data/Localization/portuguese_(brazil)/global.ini) | `53d75864604b168c12147a4fac6cc10e9bb699e1549d0518236d2e43ae1d2e66` |
+| portuguese_br | `danielgmota/StarCitizen-Localization@develop` | [`77e0705`](https://github.com/danielgmota/StarCitizen-Localization/blob/77e0705eb85140095e04d0a130bf96c3cb68d63b/data/Localization/portuguese_(brazil)/global.ini) | `793d9214659b11b98d869ac49ecfa4921180425b199ea7c9a3867862cd2d9830` |
 | portuguese_br_dymerz | `Dymerz/StarCitizen-Localization@main` | [`76dee20`](https://github.com/Dymerz/StarCitizen-Localization/blob/76dee205b83b4f6ba520f7e5b9677044d06ef09c/data/Localization/portuguese_(brazil)/global.ini) | `ae5088bf05e0196cc1d3203a214cdc1c0203d8d70a43083bf3fe754f065693b1` |
 | spanish | `Thord82/Star_citizen_ES@main` | [`56e6215`](https://github.com/Thord82/Star_citizen_ES/blob/56e6215558b6e3f49851597289761154fa516781/global.ini) | `5181b3b49ab5df1d0de35ba6e1960a11b4fe278bc76e91c088dc7b2b9f64a70b` |
 
@@ -30,7 +30,7 @@ What was passed to the generator/merger and what it produced.
 
 ### english
 
-- Generated at: `2026-12-18T23:14:16` (build `13468618`)
+- Generated at: `2026-12-19T14:42:43` (build `13468618`)
 - Input `base_en.ini` (game build): sha256 `2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424`
 - Input `base.ini`: the game's own English base (no community translation) — sha256 `2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424`
 - Outputs (8 files):
@@ -45,7 +45,7 @@ What was passed to the generator/merger and what it produced.
 
 ### french
 
-- Generated at: `2026-12-18T23:16:41` (build `13468618`)
+- Generated at: `2026-12-19T14:42:43` (build `13468618`)
 - Input `base_en.ini` (game build): sha256 `2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424`
 - Input `base.ini` (original translation): `Dymerz/StarCitizen-Localization@76dee20` — sha256 `60205e545d2c3883c30ccbc5a2182ca00272a5df91c1f0c67bb5fa8b2555a40f`
 - Outputs (8 files):
@@ -60,7 +60,7 @@ What was passed to the generator/merger and what it produced.
 
 ### italian
 
-- Generated at: `2026-12-18T23:18:52` (build `13468618`)
+- Generated at: `2026-12-19T14:42:44` (build `13468618`)
 - Input `base_en.ini` (game build): sha256 `2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424`
 - Input `base.ini` (original translation): `Dymerz/StarCitizen-Localization@76dee20` — sha256 `fb5ef74c6a4aa77bf79b133f0a04f3f70b4b82a3241cb3f6bec36f3eaa3de765`
 - Outputs (8 files):
@@ -75,13 +75,13 @@ What was passed to the generator/merger and what it produced.
 
 ### portuguese_br
 
-- Generated at: `2026-12-18T23:21:52` (build `13468618`)
+- Generated at: `2026-12-19T14:42:45` (build `13468618`)
 - Input `base_en.ini` (game build): sha256 `2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424`
-- Input `base.ini` (original translation): `danielgmota/StarCitizen-Localization@4689ddf` — sha256 `53d75864604b168c12147a4fac6cc10e9bb699e1549d0518236d2e43ae1d2e66`
+- Input `base.ini` (original translation): `danielgmota/StarCitizen-Localization@77e0705` — sha256 `793d9214659b11b98d869ac49ecfa4921180425b199ea7c9a3867862cd2d9830`
 - Outputs (8 files):
   - `components_desc_enhancements.ini` — sha256 `4541507d2ca25f765ac7d3699cf02427f7413d5c25d818bc86606f15d573aba7`
   - `fps_weapons_desc_enhancements.ini` — sha256 `4eb999bc5e1e72e7a86e2e683aacc43353da1f9ecf868279bb6055a4bdf6bc1f`
-  - `global.ini` — sha256 `48df5c159665c318883930ced90307b177c133100b5f17fc4a394a43f8927a94`
+  - `global.ini` — sha256 `4f4df31aeed9b49a3ec72b13afb15ebfe8562670b8ca8ed4624f65c9e1b8f687`
   - `journal_enhancements.ini` — sha256 `f3697ade59cd93d4cd6aea5f374a8d36a06609963e211e636dd9e84b7229341f`
   - `missile_enhancements.ini` — sha256 `3df357151d99cf4e5c9ef5efc44f57d4e392cdb370d75bf72c4b8d373f425703`
   - `mission_rewards_enhancements.ini` — sha256 `81dd73398303f1ef4c0a913c05e754e224a3b80c292bd64d5618cc39c0fe4111`
@@ -90,7 +90,7 @@ What was passed to the generator/merger and what it produced.
 
 ### portuguese_br_dymerz
 
-- Generated at: `2026-12-18T23:24:37` (build `13468618`)
+- Generated at: `2026-12-19T14:42:46` (build `13468618`)
 - Input `base_en.ini` (game build): sha256 `2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424`
 - Input `base.ini` (original translation): `Dymerz/StarCitizen-Localization@76dee20` — sha256 `ae5088bf05e0196cc1d3203a214cdc1c0203d8d70a43083bf3fe754f065693b1`
 - Outputs (8 files):
@@ -105,7 +105,7 @@ What was passed to the generator/merger and what it produced.
 
 ### spanish
 
-- Generated at: `2026-12-18T23:26:54` (build `13468618`)
+- Generated at: `2026-12-19T14:42:47` (build `13468618`)
 - Input `base_en.ini` (game build): sha256 `2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424`
 - Input `base.ini` (original translation): `Thord82/Star_citizen_ES@56e6215` — sha256 `5181b3b49ab5df1d0de35ba6e1960a11b4fe278bc76e91c088dc7b2b9f64a70b`
 - Outputs (8 files):

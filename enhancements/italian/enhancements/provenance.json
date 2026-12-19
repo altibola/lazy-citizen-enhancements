@@ -1,11 +1,11 @@
 {
   "build": "13468618",
   "language": "italian",
-  "generated_at": "2026-12-18T23:18:52",
+  "generated_at": "2026-12-19T14:42:44",
   "inputs": {
     "base_en.ini": {
       "sha256": "2f95fad1bad4e2607015d470a1aebd1a8f724d815cab890e3a93be056d914424",
-      "path": "D:\\starcitizen\\projects\\lce\\lazy-citizen-enhancements\\enhancements\\base_en.ini"
+      "path": "/home/runner/work/lazy-citizen-enhancements/lazy-citizen-enhancements/enhancements/base_en.ini"
     },
     "base.ini": {
       "url": "https://raw.githubusercontent.com/Dymerz/StarCitizen-Localization/main/data/Localization/italian_(italy)/global.ini",
